@@ -8,6 +8,8 @@
 // two-word closer ("Bring beer."). It won three independent
 // shuffled scorings (24/25/25 of 25, ranks 1/1/1) against three
 // other mechanism families plus saturated dad-joke rivals.
+// The closer "Bring beer." is the dad labor fee: free diagnosis,
+// paid in beer, which is exactly how the Sunday repair economy works.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
